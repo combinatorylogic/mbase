@@ -1,3 +1,5 @@
+
+
 # COPYING
 
 Copyright (c) by Meta Alternative Ltd, 2005-2017. All rights reserved.
@@ -119,6 +121,7 @@ Optional
 * Core:
     -  MBaseCore.dll, MBaseBin.dll: MBase assemblies
     - repl.exe: simple MBase REPL
+    - mb0.exe: MBase bootstrap tool
 
 * Extra:
     - MBasePackrat.dll: PEG/Pratt compiler
@@ -173,4 +176,3 @@ Optional
 *  `src/l/lib/ssa/*`
 
     Generic SSA suppport and an SSA MBase compiler backend plugin
-
